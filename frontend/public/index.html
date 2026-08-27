@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<!-- Dark is the product's designed default, so declare it before the
+     stylesheet parses -- otherwise the browser paints one white frame
+     between first paint and CSS load. -->
+<meta name="color-scheme" content="dark light">
+<title>Agentic Hyperlocal Ad Activation — Live Demo</title>
+<style>html,body{background:#08090b;margin:0}</style>
+<!-- Plus Jakarta Sans, loaded from Google Fonts. preconnect opens the two
+     connections (CSS host + font-file host) before the stylesheet is parsed,
+     which removes a round trip. display=swap means an offline or slow demo
+     renders immediately in the fallback stack rather than showing nothing --
+     the layout is metric-tolerant, so that degrades rather than breaks. -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<div id="root"></div>
+<script src="bundle.js"></script>
+</body>
+</html>

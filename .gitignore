@@ -1,0 +1,11 @@
+# Python
+__pycache__/
+*.pyc
+backend/data/*.db
+backend/data/*.db-journal
+
+# Node
+frontend/node_modules/
+
+# OS
+.DS_Store
